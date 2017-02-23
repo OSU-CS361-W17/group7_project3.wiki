@@ -1,5 +1,1 @@
-**USER STORIES**
-
-*User Story 1*
-
-*User Story 2*
+**#1:** As a player, I want there to be two Civilian ships (Clipper-3 and Dinghy-1) that sink after being shot once, so that there's more variety among ships.
