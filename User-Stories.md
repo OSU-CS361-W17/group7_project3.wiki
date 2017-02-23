@@ -1,1 +1,2 @@
-**#1:** As a player, I want there to be two Civilian ships (Clipper-3 and Dinghy-1) that sink after being shot once, so that there's more variety among ships.
+1. As a player, I want there to be two Civilian ships (Clipper-3 and Dinghy-1) that sink after being shot once, so that there's more variety among ships.
+2. As a user, I want the Batleship and Submarine to be immune to scans, to diversify gameplay.
