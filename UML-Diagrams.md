@@ -1,6 +1,6 @@
 <details>
   <summary>**UML Diagram- Sequence**</summary>
-    ![**UML Diagram- Sequence**](https://www.dropbox.com/s/57i4azx0c4ottvp/battleship-sequence-diagram.png?raw=1)
+    ![**UML Diagram- Sequence**](https://www.dropbox.com/s/faelxq5d2uahbas/battleship-sequence-diagram-2.png?dl=1)
 </details>
 
 <details>
