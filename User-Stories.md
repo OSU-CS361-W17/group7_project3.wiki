@@ -2,7 +2,7 @@
   * **Conversation:** There will be a "Civilian" class of ship, and a "Military" class of ship, that will be created via inheritance. Each having their own behaviors.
   * **Confirmation:** 
     * "Ship" is treated as a Civilian ship. It sinks after a single hit to any part.
-    * "MilitaryShip" is a subclass of "Ship." It has an additional option to be stealth and not be detected by scans. It also will only sink after multiple hits.
+    * "MilitaryShip" is a subclass of "Ship." It has an additional option to have stealth and not be detected by scans. It also will only sink after multiple hits.
 
 2. * **Card:** As a player, I want there to be two Civilian ships (Clipper-3 and Dinghy-1) that sink after being shot once, so that there's more variety among ships.
   * **Conversation:** These should replace the Cruiser and Destroyer, as the assignment specifies.
