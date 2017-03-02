@@ -11,7 +11,7 @@
 
 <details>
   <summary>**UML Diagram- Proposed**</summary>
-    ![**UML Diagram- Proposed**](http://www.top13.net/wp-content/uploads/2015/10/perfectly-timed-funny-cat-pictures-5.jpg)
+    ![**UML Diagram- Proposed**](https://www.dropbox.com/s/xyurvj4c9r0uzq4/Battleship%20Proposal.png?dl=1)
 </details>
 
 
