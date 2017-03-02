@@ -1,4 +1,4 @@
-1. * **Card:** As a player, I want there to be different types of ships to add some variety to the game.
+1. * **Card:** As a player, I want there to be different types of ships so that there is more variety to the game.
   * **Conversation:** There will be a "Civilian" class of ship, and a "Military" class of ship, that will be created via inheritance. Each having their own behaviors.
   * **Confirmation:** 
     * "Ship" is treated as a Civilian ship. It sinks after a single hit to any part.
