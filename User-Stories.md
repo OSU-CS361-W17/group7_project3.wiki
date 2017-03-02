@@ -4,6 +4,7 @@
     * The game includes a civilian ship named "Clipper" with length 3.
     * The game includes a civilian ship named "Dinghy" with length 1.
     * Both civilian ships sink after being hit only once. Other than this, they function the same as Military ships.
+    * Cruiser and Destroyer are no longer in the game.
 
 2. * **Card:** As a user, I want the Battleship and Submarine to be immune to scans, to diversify gameplay.
   * **Conversation:** We're assuming that only military ships are capable of stealth, so only the MilitaryShip class needs the stealth attribute.
