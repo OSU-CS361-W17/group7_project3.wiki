@@ -17,5 +17,5 @@
 
 <details>
   <summary>**UML Diagram- Final**</summary>
-    ![**UML Diagram- Final**](http://www.top13.net/wp-content/uploads/2015/10/perfectly-timed-funny-cat-pictures-5.jpg)
+    ![**UML Diagram- Final**](http://imgur.com/a/xUdmh)
 </details>
