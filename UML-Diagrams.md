@@ -17,6 +17,6 @@
 
 <details>
   <summary>**UML Diagram- Final**</summary>
-    ![**UML Diagram Final**](http://tinypic.com/r/w2fx4y/9)
+    ![**UML Diagram Final**](http://imgur.com/JDSsLJE)
 
 </details>
