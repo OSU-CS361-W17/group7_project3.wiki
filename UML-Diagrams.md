@@ -17,5 +17,5 @@
 
 <details>
   <summary>**UML Diagram- Final**</summary>
-    ![**UML Diagram- Final**](http://imgur.com/a/xUdmh)
+    ![**UML Diagram- Final**](https://ibb.co/jshgov)
 </details>
